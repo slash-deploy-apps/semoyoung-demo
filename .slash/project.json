@@ -1,0 +1,38 @@
+{
+  "schemaVersion": "1.1.0",
+  "projectId": null,
+  "createdAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-01-01T00:00:00.000Z",
+  "platform": "cloud",
+  "app": {
+    "type": "webapp",
+    "framework": null,
+    "runtime": null
+  },
+  "preferences": {
+    "techPreference": "medium",
+    "questionLevel": "medium",
+    "designDocs": false,
+    "subagentMode": "normal",
+    "specDriven": true,
+    "tdd": false
+  },
+  "deployment": {
+    "provider": "none",
+    "status": "not_deployed",
+    "url": null,
+    "lastDeployedAt": null
+  },
+  "resources": [],
+  "devServers": [
+    {
+      "id": "web",
+      "name": "web",
+      "command": "pnpm dev",
+      "port": 3000,
+      "cwd": ".",
+      "stopCommand": null,
+      "primary": true
+    }
+  ]
+}
