@@ -2,7 +2,7 @@
   "schemaVersion": "1.1.0",
   "projectId": null,
   "createdAt": "2026-01-01T00:00:00.000Z",
-  "updatedAt": "2026-01-01T00:00:00.000Z",
+  "updatedAt": "2026-06-22T11:28:01.596Z",
   "platform": "cloud",
   "app": {
     "type": "webapp",
@@ -23,7 +23,27 @@
     "url": null,
     "lastDeployedAt": null
   },
-  "resources": [],
+  "resources": [
+    {
+      "id": "res_db_db",
+      "kind": "database",
+      "role": "primary",
+      "provider": "turso",
+      "externalId": "project-2-db",
+      "status": "ready",
+      "connection": {
+        "urlEnv": "DATABASE_URL",
+        "tokenEnv": "DATABASE_AUTH_TOKEN"
+      },
+      "metadata": {
+        "localName": "db",
+        "projectSlug": "project-2",
+        "remoteName": "project-2-db"
+      },
+      "createdAt": "2026-06-22T11:28:01.596Z",
+      "updatedAt": "2026-06-22T11:28:01.596Z"
+    }
+  ],
   "devServers": [
     {
       "id": "web",
